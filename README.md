@@ -13,7 +13,7 @@
 | Project | Stack | Links |
 | :--- | :--- | :--- |
 | **[Fynance](https://github.com/heyharit/fynance)** | React 19, TypeScript, TanStack Query, Zod, Recharts, Supabase | [Live App](https://thehissa.web.app) |
-| **[SayIt](https://github.com/heyharit/sayit)** | React 19, Whisper WASM, WebCodecs, Framer Motion, `mp4-muxer` | Zero-backend 60fps MP4 Studio |
+| **[SayIt](https://github.com/heyharit/sayit)** | React 19, Whisper WASM, WebCodecs, Framer Motion, `mp4-muxer` | [Live Demo](https://sayitstudio.vercel.app) |
 | **[RECOIL — The rIQ](https://github.com/heyharit/recoil)** | Godot 4.7, GDScript, BFS/DFS Solver, Supabase, WebSockets | [Play Store](https://play.google.com/store/apps/details?id=com.undooming.recoil) · [Web](https://recoilpuzzle.web.app) |
 | **[BOGEY!](https://github.com/heyharit/bogey)** | Flutter, Dart, Node.js, Express, Socket.IO | Real-time Party Multiplayer |
 | **[MarginGuard](https://github.com/heyharit/MarginGuard)** | React 19, GSAP, Framer Motion, Tailwind CSS | [Live App](https://hypeup-exe.web.app) |
